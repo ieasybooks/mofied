@@ -8,7 +8,7 @@
 | web                                     | `apps/web`                                                   | `web-v0.1.3`     | mofied.com (`Release web`, `web.yml`); see [web deployment](web-deployment.md)                        |
 | contracts, design, fixtures and session | `packages/*`                                                 | `session-v0.2.0` | Nothing themselves: their release raises the web and the apps that use them                           |
 
-Each component's version is its `package.json`'s, which the apps and the web show. `release-please-config.json` sets the components up and `.release-please-manifest.json` holds their released versions. The iOS build number and the Android version code follow from the apps' version ([ieasybooks/release](#the-shared-release-tooling)'s build numbers: 1.2.3 builds as 1002003), so a release never needs one raised by hand.
+Each component's version is its `package.json`'s, which the apps and the web show. `release-please-config.json` sets the components up and `.release-please-manifest.json` holds their released versions. The apps' component has no name (an empty `package-name` and no `component`), as their tags have none (`v<version>`): with a name, release-please 17 doesn't tag a release pull request that raises only the apps. The iOS build number and the Android version code follow from the apps' version ([ieasybooks/release](#the-shared-release-tooling)'s build numbers: 1.2.3 builds as 1002003), so a release never needs one raised by hand.
 
 ## Commit messages
 
