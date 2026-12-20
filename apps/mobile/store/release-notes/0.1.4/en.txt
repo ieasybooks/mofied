@@ -1,0 +1,1 @@
+The app's info button now opens four full pages: About Mofied, Privacy policy, the new Terms of use, and Contact & support. Their links open with a tap.
