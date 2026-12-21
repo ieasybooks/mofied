@@ -24,7 +24,7 @@
     },
     "apps/mobile": {
       "name": "@mofied/mobile",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "dependencies": {
         "@mofied/contracts": "workspace:*",
         "@mofied/design": "workspace:*",
@@ -56,7 +56,7 @@
     },
     "apps/web": {
       "name": "@mofied/web",
-      "version": "0.1.3",
+      "version": "0.2.0",
       "dependencies": {
         "@mofied/contracts": "workspace:*",
         "@mofied/design": "workspace:*",
@@ -84,7 +84,7 @@
     },
     "packages/design": {
       "name": "@mofied/design",
-      "version": "0.1.1",
+      "version": "0.1.2",
     },
     "packages/fixtures": {
       "name": "@mofied/fixtures",
